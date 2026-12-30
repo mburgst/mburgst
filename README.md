@@ -1,3 +1,5 @@
+[![Markus · SID music, live visuals and retro code](https://mburgst.github.io/images/markus.png)](https://mburgst.github.io/)
+
 # Hi, I’m Markus.
 
 I write software for the Commodore 64 and modern desktops. I like working where sound, graphics and hardware meet, from individual SID voices to a wall of live video.
